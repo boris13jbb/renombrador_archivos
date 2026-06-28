@@ -1,0 +1,3 @@
+# Renombrador de Archivos
+# No se requieren dependencias externas.
+# Usa Python 3 con Tkinter (incluido en la instalación estándar de Python en Windows).

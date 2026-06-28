@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.Python
+env/
+venv/
+.venv/
+
+# PyInstaller
+build/
+dist/
+
+# IDE
+.cursor/
+.vscode/
+.idea/
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
+
+# Instalador (salida compilada)
+Output/
+installer_salida/
+*.exe

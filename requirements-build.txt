@@ -1,0 +1,3 @@
+# Dependencias SOLO para crear el instalador (.exe).
+# No son necesarias para ejecutar la app con: python main.py
+pyinstaller>=6.0
